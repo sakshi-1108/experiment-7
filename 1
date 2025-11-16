@@ -1,0 +1,37 @@
+class Animal {
+    void eat() {
+        System.out.println("Animal is eating");
+    }
+}
+
+// First interface
+interface Pet {
+    void play();
+}
+interface Wild {
+    void hunt();
+}
+
+// multiple interfaces
+class Dog extends Animal implements Pet, Wild {
+    public void play() {
+        System.out.println("Dog loves to play");
+    }
+
+    public void hunt() {
+        System.out.println("Dog can hunt too");
+    }
+}
+
+public class ClassAndInterfaceDemo {
+    public static void main(String[] args) {
+ System.out.println("Name: Sakshi");
+        System.out.println("Roll No.: 24csu288");
+        System.out.println("----------------------");
+
+        Dog dog = new Dog();
+        dog.eat();    // from Animal class
+        dog.play();   // from Pet interface
+        dog.hunt();   // from Wild interface
+    }
+}
